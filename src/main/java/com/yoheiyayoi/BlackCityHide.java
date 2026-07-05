@@ -1,5 +1,6 @@
 package com.yoheiyayoi;
 
+import com.yoheiyayoi.command.CommandRegister;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.ResourceLocation;
@@ -14,6 +15,8 @@ public class BlackCityHide implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Hello World from BlackCityHide!");
+
+		CommandRegister.register();
 	}
 
 	public static ResourceLocation id(String path) {
