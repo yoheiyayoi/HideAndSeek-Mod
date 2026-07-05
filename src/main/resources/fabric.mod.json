@@ -16,7 +16,8 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.yoheiyayoi.BlackCityHide"
+			"com.yoheiyayoi.BlackCityHide",
+			"com.yoheiyayoi.scoreboard.ScoreboardMod"
 		],
 		"client": [
 			"com.yoheiyayoi.client.BlackCityHideClient"

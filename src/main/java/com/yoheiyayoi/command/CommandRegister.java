@@ -8,7 +8,7 @@ public class CommandRegister {
     public static void register() {
         // bro api is not the same with 1.21.11 i gonna get a headache
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(Commands.literal("hideandseek")
+            dispatcher.register(Commands.literal("hide")
                     .requires(source -> source.hasPermission(2))
                     .then(Commands.literal("test")
                             .executes(context -> {
